@@ -1,0 +1,106 @@
+{
+  "stats": {
+    "suites": 1,
+    "tests": 1,
+    "passes": 1,
+    "pending": 0,
+    "failures": 0,
+    "start": "2025-08-22T01:45:09.600Z",
+    "end": "2025-08-22T01:45:11.934Z",
+    "duration": 2334,
+    "testsRegistered": 1,
+    "passPercent": 100,
+    "pendingPercent": 0,
+    "other": 0,
+    "hasOther": false,
+    "skipped": 0,
+    "hasSkipped": false
+  },
+  "results": [
+    {
+      "uuid": "ca3be93c-c7e8-4c66-91d2-3d3249ae26cc",
+      "title": "",
+      "fullFile": "cypress\\e2e\\verpetsdispo.cy.js",
+      "file": "cypress\\e2e\\verpetsdispo.cy.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "0100cb34-c99a-4223-b8d5-143493dc8abc",
+          "title": "template spec",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "Visite a página de principal do AdoPet e clique no botão ‘Ver pets disponíveis para adoção",
+              "fullTitle": "template spec Visite a página de principal do AdoPet e clique no botão ‘Ver pets disponíveis para adoção",
+              "timedOut": null,
+              "duration": 829,
+              "state": "passed",
+              "speed": "fast",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.visit('https://adopet-frontend-cypress.vercel.app/');\ncy.get('.button').click();",
+              "err": {},
+              "uuid": "7a0930ba-01b3-455f-8a0c-fd1f68ccc492",
+              "parentUUID": "0100cb34-c99a-4223-b8d5-143493dc8abc",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "7a0930ba-01b3-455f-8a0c-fd1f68ccc492"
+          ],
+          "failures": [],
+          "pending": [],
+          "skipped": [],
+          "duration": 829,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    }
+  ],
+  "meta": {
+    "mocha": {
+      "version": "7.0.1"
+    },
+    "mochawesome": {
+      "options": {
+        "quiet": false,
+        "reportFilename": "mochawesome",
+        "saveHtml": true,
+        "saveJson": true,
+        "consoleReporter": "spec",
+        "useInlineDiffs": false,
+        "code": true
+      },
+      "version": "7.1.3"
+    },
+    "marge": {
+      "options": {
+        "reportDir": "cypress/results",
+        "overwrite": false,
+        "html": true,
+        "json": true,
+        "timestamp": "mmddyyyy_HHMMss"
+      },
+      "version": "6.2.0"
+    }
+  }
+}
